@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "ansible": {
+      "command": "podman",
+      "args": [
+        "run",
+        "--rm",
+        "-i",
+        "-v",
+        "/home/r3dd2wg/ansible-gemini:/workspace",
+        "-e",
+        "WORKSPACE_ROOT=/workspace",
+        "ghcr.io/ansible/devtools-mcp-server:latest",
+        "--stdio"
+      ],
+      "trust": false
+    }
+  }
+}
