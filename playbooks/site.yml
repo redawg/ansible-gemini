@@ -1,0 +1,9 @@
+---
+# Starter playbook — extend or replace via Gemini + Ansible MCP tools.
+- name: Local sanity check
+  hosts: local
+  gather_facts: false
+  tasks:
+    - name: Confirm Ansible runs
+      ansible.builtin.debug:
+        msg: "ansible-gemini project is ready"
